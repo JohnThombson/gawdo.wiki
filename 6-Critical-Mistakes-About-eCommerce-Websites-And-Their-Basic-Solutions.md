@@ -2,6 +2,8 @@ In this digitalized era, customers are more motivated towards online shopping. O
 
 Yes, the average customer indeed has a lot of information available online. No one will buy any product without reading comments and reviews about the product. Usually, they also compare the products with other similar products available in the market. The competition is tough, and any brand or company needs to focus on their eCommerce website. The owner must pay more attention to provide a great user experience to their customers to be successful. If you are interested in having an eCommerce website, you can contact a certified [eCommerce Web Development Company in Dubai](https://www.adwebstudio.com/ecommerce-website-development-dubai). They will avoid big mistakes and put their optimal efforts while creating your eCommerce website.
 
+![](https://www.strikingly.com/content/static/4993699a077cd1669a9ca038230cdd79/d17c2/2020-05-20-best-free-ecommerce-website-builder.jpg)
+
 However, in today’s article, we are going to discuss some critical mistakes and their basic solutions. Such mistakes can hurt your eCommerce website's success. So, continue reading the article!
 
 ## Mistake 1- Use Of Poor Quality Images:
